@@ -1,0 +1,11 @@
+Portal de Rematrículas – horario con Inglés durante todo el semestre
+
+El archivo index.html contiene la programación académica integrada. Para publicar esta versión, reemplaza el index.html del repositorio por este archivo.
+
+Cambios en el horario de prueba:
+- Inglés se muestra bajo la etiqueta “Durante todo el semestre”.
+- Los encuentros de Inglés se comparan con los del Bloque 1 y del Bloque 2, y con otros niveles de Inglés.
+- Bloque 1 y Bloque 2 siguen comparándose por separado entre sí.
+- Se retiró el subtítulo bajo cada bloque y el aviso que indicaba que las asignaturas sin bloque no se comparaban.
+
+La inscripción oficial continúa realizándose en Banner.
